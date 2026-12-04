@@ -1,35 +1,41 @@
-# CODSOFT AI Internship
+# Task 3: AI Image Captioning
 
-## Task 1: Rule-Based Chatbot
+CODSOFT Artificial Intelligence Internship
 
-### About the Project
-This project is a simple rule-based chatbot developed using Python. It interacts with users and provides responses based on predefined rules and pattern matching.
+## Project Description
+An AI-powered Image Captioning and Understanding System developed using Python.
 
-### Technologies Used
+The application combines computer vision and natural language processing to classify images, generate captions, and extract text from documents.
+
+## Features
+- Upload and preview images.
+- Image classification using CLIP.
+- Automatic caption generation using BLIP.
+- Text extraction using Tesseract OCR.
+- User-friendly graphical interface using Tkinter.
+
+## Technologies Used
 - Python
-- Regular Expressions
-- Random Module
-- DateTime Module
+- PyTorch
+- Hugging Face Transformers
+- BLIP
+- CLIP
+- Tesseract OCR
+- PyTesseract
+- Pillow
+- Tkinter
 
-### Features
-- Greeting responses
-- Answers basic questions
-- Responds to user feelings
-- Tells jokes
-- Provides current date and time
-- Handles basic conversations
-- Exit functionality
+## How to Run
 
-### How to Run
 1. Install Python.
-2. Download chatbot.py.
-3. Open the terminal.
-4. Run the following command:
+2. Install required packages:
+   pip install -r requirements.txt
+3. Install Tesseract OCR.
+4. Run:
+   python image_captioning.py
 
-   python chatbot.py
-
-### Author
+## Author
 Aarya Maitra
 
-### Internship
+## Internship
 CODSOFT Artificial Intelligence Internship
